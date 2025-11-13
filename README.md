@@ -4,7 +4,11 @@ refactor the [zipa](https://github.com/lingjzhu/zipa.git)
 - eliminate other dependencies
 - eliminate and remain only for CRCTC Model [anyspeech/zipa-large-crctc-500k](https://huggingface.co/anyspeech/zipa-large-crctc-500k/resolve/main/zipa_large_crctc_500000_avg10.pth?download=true)
 
-
+### setup 
+git clone zipa repository. need ipa tokenizer `ipa_simplified/unigram_127.model` from author's repository 
+```
+git clone https://github.com/lingjzhu/zipa.git
+```
 
 ### run script 
 
